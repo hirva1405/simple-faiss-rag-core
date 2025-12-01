@@ -1,0 +1,34 @@
+Ignore the virtual environment folder
+
+.venv/
+venv/
+env/
+
+Ignore Python specific files
+
+pycache/
+*.pyc
+*.pyo
+
+Ignore common data files or models downloaded during runtime
+
+This is crucial as embedding models are often large
+
+.ipynb_checkpoints/
+*.db
+*.sqlite3
+
+Ignore FAISS Index files (if you save them locally)
+
+*.faiss
+*.index
+
+Operating System Files
+
+.DS_Store
+Thumbs.db
+
+Large Model/Data Directory (if you download models outside the venv)
+
+models/
+data/
